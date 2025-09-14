@@ -1,3 +1,2 @@
-# Getting started with React + Shema
-
-A project for learning the fundamental concepts of React.
+This is week 01 components assignment.
+Making bookstore website with React!

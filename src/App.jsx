@@ -1,20 +1,16 @@
-import Excerpt from "./Excerpt";
+import Header from "./components/Header.jsx";
+import Footer from "./components/Footer.jsx";
+import BookList from "./components/BookList.jsx";
+import "./index.css";
 
 function App() {
     return (
         <div>
-            <Excerpt
-                title="React is awesome!😎"
-                body="I enjoy developing with React."
-            />
-            <Excerpt
-                title="HTML rocks!🪨"
-                body="The real web is markup."
-            />
-            <Excerpt
-                title="CSS rules them all.📏"
-                body="It's all about how it looks!"
-            />
+            <Header />
+            <main>
+                <BookList />
+            </main>
+            <Footer />
         </div>
     );
 }

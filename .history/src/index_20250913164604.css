@@ -1,0 +1,32 @@
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.book_header {
+    background: #c9af98;
+    color: #3a4660;
+    text-align: center;
+    padding: 1em;
+    border-bottom: 5px solid #3a4660;
+}
+
+.book_footer {
+    background: #3a4660;
+    color: white;
+    text-align: center;
+    padding: 0.5em;
+}
+
+main {
+    padding-top: 1em;
+    padding-bottom: 14em;
+    padding-left: 2em;
+}
